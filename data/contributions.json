@@ -1,7 +1,7 @@
 {
   "username": "eswarreddysatti",
-  "total": 1400,
-  "current_streak": 14,
+  "total": 1401,
+  "current_streak": 0,
   "longest_streak": 31,
   "best_day": {
     "date": "2026-06-27",
@@ -1596,8 +1596,8 @@
     },
     {
       "date": "2026-12-11",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     },
     {
       "date": "2025-12-13",
@@ -1858,6 +1858,11 @@
       "date": "2026-12-05",
       "count": 1,
       "level": 1
+    },
+    {
+      "date": "2026-12-12",
+      "count": 0,
+      "level": 0
     }
   ]
 }
